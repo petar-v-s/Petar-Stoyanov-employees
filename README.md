@@ -68,3 +68,23 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+# CSV Employee Overlap
+
+## Features
+
+- SelectFile.jsx: Handles the logic (file upload, parsing, state).
+- SelectFileView.jsx: Handles the UI rendering (table, button, message).
+- Utility files (csvParser.js, overlapCalculator.js, dateParser.js): Handle specific reusable tasks like parsing or calculating.
+- I used 'TestCSV.csv' which can be found in the public folder to test
+
+## Possible improvements
+
+- Break down the logic on even smaller functions and components
+- Instead of hard coding messages like "Select CSV File" or "No overlapping employees.", we can use a constants.js or a translations
+- Add loading indicator while file is being parsed
+- Add drag & drop support
+- Use Typescript for handling data types
+- Unit test for the files in the utils folder
+- use Styled components for styling
